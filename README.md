@@ -85,19 +85,24 @@ A suite of high-performance, memory-efficient micro-libraries and tools written 
 - [**MLOps pipeline using Airflow**](https://github.com/Patotricks15/mlops_airflow)
 - [**Infrastructure As a Code**](https://github.com/Patotricks15/iac_study)
 - [**CI/CD - Continuous Integration and Continuous Delivery**](https://github.com/Patotricks15/cicd_study)
-- **System Design**: current
-- [**Recommendation System Design**](https://github.com/Patotricks15/recommendation-system-design-projects)
-- [**Time Series Forecasting System Design**](https://github.com/Patotricks15/time-series-forecasting-system-design-projects)
-- [**Churn Prediction System Design**](https://github.com/Patotricks15/churn-prediction-system-design-projects)
-- [**Fraud Detection System Design**](https://github.com/Patotricks15/fraud-detection-system-design-projects)
-- [**Uber-like Systems Design**](https://github.com/Patotricks15/uber-like-systems-design-projects)
-- [**Fraud Detection Portfolio**](https://github.com/Patotricks15/fraud-detection-portfolio)
-- [**Customer Lifetime Value Portfolio**](https://github.com/Patotricks15/customer-lifetime-value-portfolio)
-- [**Credit Score Portfolio**](https://github.com/Patotricks15/credit-score-portfolio)
-- [**Customer Segmentation Portfolio**](https://github.com/Patotricks15/customer-segmentation-portfolio)
-- [**Dynamic Pricing Design**](https://github.com/Patotricks15/dynamic-pricing-design-projects)
-- [**Cybersecurity ML Projects**](https://github.com/Patotricks15/cybersecurity-ml-projects)
-- [**Game Theory ML Projects**](https://github.com/Patotricks15/game-theory-portfolio)
+### Portfolio and Project Hubs
+
+| Area | Central project repository |
+|---|---|
+| Anomaly Detection | Central hub not published yet |
+| Churn Prediction | [Churn Prediction System Design](https://github.com/Patotricks15/churn-prediction-system-design-projects) |
+| Credit Score | [Credit Score Portfolio](https://github.com/Patotricks15/credit-score-portfolio) |
+| Customer Lifetime Value | [Customer Lifetime Value Portfolio](https://github.com/Patotricks15/customer-lifetime-value-portfolio) |
+| Customer Segmentation | [Customer Segmentation Portfolio](https://github.com/Patotricks15/customer-segmentation-portfolio) |
+| Cybersecurity ML | [Cybersecurity ML Projects](https://github.com/Patotricks15/cybersecurity-ml-projects) |
+| Dynamic Pricing | [Dynamic Pricing Projects](https://github.com/Patotricks15/dynamic-pricing-design-projects) |
+| Fraud Detection | [Fraud Detection Portfolio](https://github.com/Patotricks15/fraud-detection-portfolio) |
+| Game Theory | [Game Theory Portfolio](https://github.com/Patotricks15/game-theory-portfolio) |
+| Marketing Mix Modeling | [Marketing Mix Modeling Projects](https://github.com/Patotricks15/marketing-mix-modeling-projects) |
+| Recommender Systems | [Recommendation System Design Projects](https://github.com/Patotricks15/recommendation-system-design-projects) |
+| Time Series | [Time Series Forecasting System Design](https://github.com/Patotricks15/time-series-forecasting-system-design-projects) |
+| Uber-like Systems | [Uber-like Systems Design](https://github.com/Patotricks15/uber-like-systems-design-projects) |
+| Uplift Modelling | [Uplift Modelling Projects](https://github.com/Patotricks15/uplift-modelling-projects) |
 - [**AWS - Cloud Practitioner**](https://github.com/Patotricks15/AWS-Cloud-Practitioner-projects)
 - [**AWS - Generative AI**](https://github.com/Patotricks15/AWS-Generative-AI-projects)
 - **AWS - Serveless Developer**: coming soon
