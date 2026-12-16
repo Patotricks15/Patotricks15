@@ -92,6 +92,7 @@ A suite of high-performance, memory-efficient micro-libraries and tools written 
 - [**Customer Lifetime Value System Design**](https://github.com/Patotricks15/customer-lifetime-value-portfolio)
 - [**Customer Segmentation System Design**](https://github.com/Patotricks15/customer-segmentation-portfolio)
 - [**Cybersecurity System Design**](https://github.com/Patotricks15/cybersecurity-ml-projects)
+- [**Demand Forecasting System Design**](https://github.com/Patotricks15/demand-forecasting-system-design-projects)
 - [**Dynamic Pricing System Design**](https://github.com/Patotricks15/dynamic-pricing-design-projects)
 - [**Fraud Detection System Design**](https://github.com/Patotricks15/fraud-detection-system-design-projects)
 - [**Game Theory System Design**](https://github.com/Patotricks15/game-theory-portfolio)
